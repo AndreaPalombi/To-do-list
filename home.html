@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Login</title>
+    <link rel="stylesheet" href="./css/login.css">
+</head>
+<body>
+    <div class="container">
+        <form class="loginForm" id="loginForm">
+            <h2>Login</h2>
+            <div class="form-group">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <button type="submit">Login</button>
+            <button type="button" onclick="register()">Register</button>
+            <p id="error-message" class="error"></p>
+        </form>
+
+        <div class="welcome-message" style="display: none;">
+            <h2>Welcome!</h2>
+            <p id="welcome-username"></p>
+            <button type="button" onclick="logout()">Logout</button>
+        </div>
+    </div>
+    <!--<script src="./js/login.js"></script>-->
+    <script src="./js/login.js"></script>
+    <script src="./js/register.js"></script>
+</body>
+</html>
